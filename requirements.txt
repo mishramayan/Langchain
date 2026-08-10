@@ -16,3 +16,5 @@ faiss-cpu
 langchain_chroma
 beautifulsoup4
 langchain-classic
+langchain_groq
+streamlit
