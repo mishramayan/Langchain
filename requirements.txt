@@ -18,3 +18,7 @@ beautifulsoup4
 langchain-classic
 langchain_groq
 streamlit
+fastapi
+uvicorn
+langserve
+sse-starlette #Streamlit dependency
